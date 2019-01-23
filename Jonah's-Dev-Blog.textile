@@ -1,0 +1,24 @@
+Link to Blog - "Instagram":https://www.instagram.com/jonah_the_j/
+
+Overview
+I mainly worked on getting this project organized and have done most of the write ups. Nothing exciting but necessary to get us working properly.
+
+Backlog
+* What was worked on and how much time
+** I’ve been working the paperwork side of the project. I’ve gotten our trello board set up with objectives for modeling, programming, and our weekly milestones. The shared google drive is up and running with folders for our weekly milestones, 3D models, research, and our proposal document. Speaking of the proposal document, the skeleton is written up, organized, and ready to be filled out. Finally, I have gathered a number of different reference images for our project using google maps. 
+* Plan for next sprint
+** Continue work on Proposal Document. Consult with team members to better plan or modify our weekly goals to keep us on track to finish our project. I will also be helping out the team members where needed.
+
+Blog
+* Challenges
+** Too many good ideas
+** Starting this project took some time due to our sheer number of ideas. We would start a meeting get a few ideas going, and by the next meeting those ideas were scrapped in favour of better ideas
+** This iterative process was great and lead us to the best idea, one we all agreed on and thought was interesting. It also took a week and a half for us to finally get started collecting research and see if the idea was feasible.
+** This was challenging for me because it was hard to pin down how the project was going to proceed, what the week to week will look like, is the scope reasonable, are our gameplay ideas feasible in the timeframe, what can we leave out for our MVP. Getting a clear understanding between four people is difficult.
+* Successes
+** Overall I believe our final idea and design we agreed upon and are now working towards is a huge success. It has great promise, the education aspect is clear, the phone interaction is interesting, and the VR interaction should be fun and physical.
+* Hours worked
+** Every class barring the first one, and two hours outside of class to get the trello and drive set up.
+
+Images/Video/Links
+	Image of the title page of the proposal document
