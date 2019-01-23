@@ -21,4 +21,4 @@ Blog
 ** Every class barring the first one, and two hours outside of class to get the trello and drive set up.
 
 **Images/Video/Links
-	***Image of the title page of the proposal document
+	**Image of the title page of the proposal document
