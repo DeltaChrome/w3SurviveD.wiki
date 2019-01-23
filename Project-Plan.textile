@@ -1,0 +1,11 @@
+Weeks
+# Planning Phase
+# Creating the Basics
+# Connecting the Inputs
+# Object spawning
+# Tool functionality
+# Tasks implemented
+# Crafting
+# Clean up
+# Testing
+# Completed Product
