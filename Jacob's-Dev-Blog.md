@@ -3,6 +3,7 @@ Link to Blog -
 Overview
 
 Backlog
+
 spent 4 hours creating and testing the current environment.
 
 spent 3+ hours on wireframes
@@ -14,11 +15,16 @@ spent 1 hour researching quad trees and other physics related code(found a libra
 spent 1 hour researching and understanding the lighting in A-FRAME(searching and reading the wiki)
 
 NEXT SPRINT
+
 Research procedural generation for island
+
 Research physics libraries
+
 Research VR and phone connection over a web environment
 
+
 Blog
+
 Participated in several meetings to determine our project. We created several ideas before agreeing upon one that we felt everyone was excited to work on and covered all of the bases. The WebVR/phone survival game began with quite a few more meetings to discuss the contents and overall plan to the game. These meetings covered everything from contents and interactions to the colour pallet of the game.
 I started to work on programming the game in JavaScript to get a feel for sizes of 3D models and performance of WebVR.
 
@@ -34,6 +40,7 @@ Added 4 directional lights
 		- Bottom faces
 		- Angle to hit 2 faces at the same time(side faces)
 		- Opposite angle to hit the other 2 faces at the same time(side faces)
+
 15+ hours worked
 
 * Images/Video/Links
