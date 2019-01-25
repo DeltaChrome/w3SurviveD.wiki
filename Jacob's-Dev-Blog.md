@@ -1,5 +1,5 @@
 Link to Blog - 
-https://jacobtynski.blogspot.com/2019/01/w3-survived-sprint-1.html
+[Blog](https://jacobtynski.blogspot.com/2019/01/w3-survived-sprint-1.html)
 
 Overview
 
