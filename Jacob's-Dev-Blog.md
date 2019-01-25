@@ -6,7 +6,7 @@ Backlog
 
 spent 4 hours creating and testing the current environment.
 
-spent 3+ hours on wireframes
+spent 2+ hours on wireframes
 
 spent ~5 hours of planning in meetings
 
@@ -41,8 +41,12 @@ Added 4 directional lights
 		- Angle to hit 2 faces at the same time(side faces)
 		- Opposite angle to hit the other 2 faces at the same time(side faces)
 
+Created a few wireframes to double as concept art on how the VR experience should play out.
+
+
 15+ hours worked
 
 * Images/Video/Links
+
 
 
