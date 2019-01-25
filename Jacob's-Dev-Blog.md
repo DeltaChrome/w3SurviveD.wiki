@@ -4,9 +4,13 @@ Overview
 
 Backlog
 spent 4 hours creating and testing the current environment.
+
 spent 3+ hours on wireframes
+
 spent ~5 hours of planning in meetings
+
 spent 1 hour researching quad trees and other physics related code(found a library)
+
 spent 1 hour researching and understanding the lighting in A-FRAME(searching and reading the wiki)
 
 NEXT SPRINT
