@@ -34,12 +34,14 @@ objects(no ray tracing) so any face in shadow would be the same colour and value
 in shadow. This means that you cannot tell where the faces end and your geometry just looks like
 a silhouette. So to bring light to the shadows of the geometry I created directional lights to 
 fake the look of light bouncing off the ground.
+
 Added 4 directional lights
-	* - 1 for harsh sunlight (casts shadows, high intensity)
-* 	- 3 for fake bounce light (doesn't cast shadows, low intensity)
-* 		- Bottom faces
-* 		- Angle to hit 2 faces at the same time(side faces)
-* 		- Opposite angle to hit the other 2 faces at the same time(side faces)
+
+ 	- 1 for harsh sunlight (casts shadows, high intensity)
+ 	- 3 for fake bounce light (doesn't cast shadows, low intensity)
+ 		- Bottom faces
+		- Angle to hit 2 faces at the same time(side faces)
+ 		- Opposite angle to hit the other 2 faces at the same time(side faces)
 
 Created a few wireframes to double as concept art on how the VR experience should play out.
 
