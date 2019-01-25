@@ -4,23 +4,23 @@ Overview
 
 Backlog
 
-spent 4 hours creating and testing the current environment.
+* spent 4 hours creating and testing the current environment.
 
-spent 2+ hours on wireframes
+* spent 2+ hours on wireframes
 
-spent ~5 hours of planning in meetings
+* spent ~5 hours of planning in meetings
 
-spent 1 hour researching quad trees and other physics related code(found a library)
+* spent 1 hour researching quad trees and other physics related code(found a library)
 
-spent 1 hour researching and understanding the lighting in A-FRAME(searching and reading the wiki)
+* spent 1 hour researching and understanding the lighting in A-FRAME(searching and reading the wiki)
 
 NEXT SPRINT
 
-Research procedural generation for island
+* Research procedural generation for island
 
-Research physics libraries
+* Research physics libraries
 
-Research VR and phone connection over a web environment
+* Research VR and phone connection over a web environment
 
 
 Blog
@@ -35,11 +35,11 @@ in shadow. This means that you cannot tell where the faces end and your geometry
 a silhouette. So to bring light to the shadows of the geometry I created directional lights to 
 fake the look of light bouncing off the ground.
 Added 4 directional lights
-	- 1 for harsh sunlight (casts shadows, high intensity)
-	- 3 for fake bounce light (doesn't cast shadows, low intensity)
-		- Bottom faces
-		- Angle to hit 2 faces at the same time(side faces)
-		- Opposite angle to hit the other 2 faces at the same time(side faces)
+	* - 1 for harsh sunlight (casts shadows, high intensity)
+* 	- 3 for fake bounce light (doesn't cast shadows, low intensity)
+* 		- Bottom faces
+* 		- Angle to hit 2 faces at the same time(side faces)
+* 		- Opposite angle to hit the other 2 faces at the same time(side faces)
 
 Created a few wireframes to double as concept art on how the VR experience should play out.
 
