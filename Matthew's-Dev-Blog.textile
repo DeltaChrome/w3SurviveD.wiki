@@ -3,12 +3,26 @@ Link to Blog -
 Overview
 
 Backlog
-*What was worked on and how much time was spent working on it
-*Plan for next sprint
+
+* Spent 3+ Hours familiarizing myself with AFRAME and WebVR
+* Spent 2+ Hours creating rock models for testing.
+* Spen 2+ Hour researching Javascript 
+* Spent Hour researching collisions
+
+Next Sprint
+
+* Get a general understanding of the networking between mobile and desktop (Being able to test it as well)
+* Help with the modeling
+* Work on the architecture of our applications
+
 
 Blog
-*Challenges
-*Successes
-*Hours worked
+One of the biggest challenges the group faced was deciding on a topic. We had many great ideas, However, it was diffuciut covering all the requirements with most of our ideas. We finally decided on  a Survivle style game for WebVR for both the mobile and desktop platform. Visually specking we agreed on a low- poly style as suggested in class due to performance contraints.
+
+One challenge for me is gonna be with relearning the javascript. It has been a whie since I have used javascript and I would like to further my understanding with the language.
+
+We all agreed on the topic with no confilit which I considar a success.
+*
+8-9 Hours Worked
 
 *Images/Video/Links
