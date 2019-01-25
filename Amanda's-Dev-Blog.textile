@@ -6,8 +6,8 @@ This week mainly consisted of planning out future steps to execute the productio
 *Backlog*
 * *What was worked on and how much time*
 ** This week was mainly focused on the interactive elements of the game, such as items that the user will be allowed to pick up and/or use (i.e. axe, backpack, fire pit, stick...) 
-**Jonah and I worked together in order to organize some of the github project card -this way everyone knew what needed to be accomplished before the next milestone and the submission of the project proposal. 
-**We also listed all assets that need to be created for the mobile aspect of the game as well as the VR environment. Additionally we made a list of items that we will be able to procedural generate.
+** Jonah and I worked together in order to organize some of the github project card -this way everyone knew what needed to be accomplished before the next milestone and the submission of the project proposal. 
+** We also listed all assets that need to be created for the mobile aspect of the game as well as the VR environment. Additionally we made a list of items that we will be able to procedural generate.
 **Completed my three assigned sections for the project proposal.
 * *Plan for next sprint*
 ** Continue to work on some VR elements that need hand modelling.
