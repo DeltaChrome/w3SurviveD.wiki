@@ -1,4 +1,4 @@
-
+"Milestone 2 - Twitter post":https://twitter.com/AmandaM88954679/status/1088928565368766464
 *MILESTONE 2*
 *Overview*
 This week mainly consisted of planning out future steps to execute the production of our VR product in a timely manner all while still producing something of quality. That being said, this cause the team to take a step back at current items that we were working on, and rethink their use. After meeting with our professor and TA, it was brought to our attention that Procedural generation for our VR environment would be a great way to go. Reason being, we would be able to generate numerous environments without the hassle of producing Maya objects by hand. This forced the team and I to take a detour on the production of environment objects but instead go for the objects that the user will be interacting with (backpack, axe, fire pit, branches). Additionally, while the team was working on their individual parts, we were reminded of the game Firewatch. This caused us to rethink our environment. Initially we wanted to create a tropical island with a body of water surrounding it causing a sense of isolation, however, upon rediscovering Firewatch, we starting thinking about this type of terrain in conjunction with the procedural drawing. We believe creating the dome with 3 circular zones; center being camp, second being interactive object land, and last circle - the outer circle being an abundance of trees. this will eliminate the need for water physics and complications regarding the island and procedural drawing. 
@@ -24,6 +24,8 @@ This week mainly consisted of planning out future steps to execute the productio
 * *Hours worked*
 ** ~6hours in class work modelling.
 ** ~2hours at home finishing up models and writing up milestone.
+
+Please refer to Twitter to see screenshots 
 
 
 *MILESTONE 1*
