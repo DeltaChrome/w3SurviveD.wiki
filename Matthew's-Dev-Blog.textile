@@ -6,7 +6,7 @@ Backlog
 
 * Spent 3+ Hours familiarizing myself with AFRAME and WebVR
 * Spent 2+ Hours creating rock models for testing.
-* Spen 2+ Hour researching Javascript 
+* Spent 2+ Hour researching Javascript 
 * Spent Hour researching collisions
 
 Next Sprint
@@ -17,11 +17,11 @@ Next Sprint
 
 
 Blog
-One of the biggest challenges the group faced was deciding on a topic. We had many great ideas, However, it was diffuciut covering all the requirements with most of our ideas. We finally decided on  a Survivle style game for WebVR for both the mobile and desktop platform. Visually specking we agreed on a low- poly style as suggested in class due to performance contraints.
+One of the biggest challenges the group faced was deciding on a topic. We had many great ideas, However, it was difficult covering all the requirements with most of our ideas. We finally decided on  a Survival style game for WebVR for both the mobile and desktop platform. Visually specking we agreed on a low- poly style as suggested in class due to performance constraints.
 
-One challenge for me is gonna be with relearning the javascript. It has been a whie since I have used javascript and I would like to further my understanding with the language.
+One challenge for me is gonna be with relearning the java script. It has been a while since I have used java script and I would like to further my understanding with the language.
 
-We all agreed on the topic with no confilit which I considar a success.
+We all agreed on the topic with no conflict which I consider a success.
 *
 8-9 Hours Worked
 
