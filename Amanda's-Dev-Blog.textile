@@ -1,3 +1,31 @@
+
+*MILESTONE 2*
+*Overview*
+This week mainly consisted of planning out future steps to execute the production of our VR product in a timely manner all while still producing something of quality. That being said, this cause the team to take a step back at current items that we were working on, and rethink their use. After meeting with our professor and TA, it was brought to our attention that Procedural generation for our VR environment would be a great way to go. Reason being, we would be able to generate numerous environments without the hassle of producing Maya objects by hand. This forced the team and I to take a detour on the production of environment objects but instead go for the objects that the user will be interacting with (backpack, axe, fire pit, branches). Additionally, while the team was working on their individual parts, we were reminded of the game Firewatch. This caused us to rethink our environment. Initially we wanted to create a tropical island with a body of water surrounding it causing a sense of isolation, however, upon rediscovering Firewatch, we starting thinking about this type of terrain in conjunction with the procedural drawing. We believe creating the dome with 3 circular zones; center being camp, second being interactive object land, and last circle - the outer circle being an abundance of trees. this will eliminate the need for water physics and complications regarding the island and procedural drawing. 
+
+*Backlog*
+* *What was worked on and how much time*
+** This week was mainly focused on the interactive elements of the game, such as items that the user will be allowed to pick up and/or use (i.e. axe, backpack, fire pit, stick...) 
+**Jonah and I worked together in order to organize some of the github project card -this way everyone knew what needed to be accomplished before the next milestone and the submission of the project proposal. 
+**We also listed all assets that need to be created for the mobile aspect of the game as well as the VR environment. Additionally we made a list of items that we will be able to procedural generate.
+**Completed my three assigned sections for the project proposal.
+* *Plan for next sprint*
+** Continue to work on some VR elements that need hand modelling.
+** Learn about procedural generation in order to start creating the environment.
+** Work on some mobile assets that allign with some of the VR assets created as the team programmer will be able to use both to attempt the proper interactions.  
+
+*Blog*
+* *Challenges*
+** Since the team and I have decided to incorporate procedural generation, we essentially lost all the time we used in the last milestone creating the 4 trees and 2 rocks by hand, although this served us good in figuring out what typw of low poly style we are going for. 
+** Maya was having a few issues this week while I was producing some of the interactive assets. this cause a delay in the production. 
+* *Successes*
+** The procedural generation was a bonus in my teams books as we will be saving time in the production time of the product since we no longer require to produce all Maya environment elements by hand. 
+** since we are leaning more towards a Firewatch inspired look, we no longer require the addition of a body of water therefore do not require the addition of water physics. 
+* *Hours worked*
+** ~6hours in class work modelling.
+** ~2hours at home finishing up models and writing up milestone.
+
+
 *MILESTONE 1*
 Link to Blog - "Twitter":https://twitter.com/AmandaM88954679/status/1086451810125008896
 *Overview*
