@@ -1,10 +1,14 @@
 Weeks
 # Planning Phase
+** research, wire frame, architecture, start creating 3D models
 # Creating the Basics
-# Connecting the Inputs
-# Object spawning
+** island generation, physics, mobile UI, task planning
+# Create interactions
+** world interactions, finish 3D models
+# Connectivity
+** phone connection, final concept art
 # Tool functionality
-# Tasks implemented
+# Tasks fully implemented
 # Crafting
 # Clean up
 # Testing
