@@ -2,20 +2,21 @@ Link to Blog - "Instagram":https://www.instagram.com/jonah_the_j/
 
 -MILESTONE 2
 Overview
+This week was about doing research, getting references, and getting into the basics of our project. I worked primarily on collecting references and forming mood boards to help get an idea of the setting and style we want for the project. I also did some organizational work, re-evaluating our project plan, made some new issues on github, and helped focus objectives week to week.
 
 Backlog
 * What was worked on and how much time
-**  
+** The mood boards took the most amount of time, about 3 hours with deliberation between team members. and the organization in total was probably just an hour, but due to wait time it was significantly more.
 * Plan for next sprint
-** 
+** Next week the focus will be on understanding and testing the random generator. As of right now we do not know if we will need additional programmers to get that working or if we need to flesh out our art direction and world building.
 
 Blog
 * Challenges
-** 
+** Right now we are still unsure as to what the setting of our game should be. We have settled on two options, tropical survival or lost in the woods. We as a group are having difficulties choosing what setting would best work for our project. So, I created two mood boards that try to help visualize what our game would look like in those two settings.
 * Successes
-** 
+** The mood boards turned out very good. I think they really help get a sense of the low poly style we are going for, and show off a distinct color palette and setting. 
 * Hours worked
-** 
+** in total about 4 hours outside of class.
 
 
 -MILESTONE 1
