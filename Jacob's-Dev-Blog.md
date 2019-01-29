@@ -49,7 +49,7 @@ Created a few wireframes to double as concept art on how the VR experience shoul
 
 15+ hours worked
 
-* Images/Video/Links
-
+SPRINT 2:
+https://jacobtynski.blogspot.com/2019/01/w3-survived-sprint-2.html
 
 
