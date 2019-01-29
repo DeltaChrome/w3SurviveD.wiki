@@ -1,5 +1,24 @@
 Link to Blog - "Instagram":https://www.instagram.com/jonah_the_j/
 
+-MILESTONE 2
+Overview
+
+Backlog
+* What was worked on and how much time
+**  
+* Plan for next sprint
+** 
+
+Blog
+* Challenges
+** 
+* Successes
+** 
+* Hours worked
+** 
+
+
+-MILESTONE 1
 Overview
 I mainly worked on getting this project organized and have done most of the write ups. Nothing exciting but necessary to get us working properly.
 
