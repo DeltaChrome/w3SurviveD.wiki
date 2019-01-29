@@ -26,4 +26,24 @@ We all agreed on the topic with no conflict which I consider a success.
 *
 8-9 Hours Worked
 
-MILESTONE 1
+MILESTONE 2
+
+Overview
+
+Backlog
+
+* Spent 3+ Hours familiarizing myself with AFRAME and WebVR
+* Spent 2+ Attempting to run the WebVR Application at home
+* Spent 1 Hour researching Javascript
+* Spent 2+ Hours working on the proposal writeup 
+
+Next Sprint
+
+
+
+
+Blog
+
+
+*
+8-9 Hours Worked
