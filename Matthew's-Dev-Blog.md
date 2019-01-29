@@ -1,7 +1,6 @@
 Link to Blog - 
 
 **MILESTONE 1**
-Overview
 
 Backlog
 
