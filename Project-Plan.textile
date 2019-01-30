@@ -4,9 +4,9 @@ Weeks
 # Creating the Basics
 ** island generation, physics, mobile UI, task planning
 # Create interactions
-** world interactions, finish 3D models
+** phone connection, VR implementation, world interactions, finish 3D models
 # Connectivity
-** phone connection, final concept art
+** , final concept art
 # Tool functionality
 # Tasks fully implemented
 # Crafting
