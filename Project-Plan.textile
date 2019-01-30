@@ -4,7 +4,7 @@ Weeks
 # Creating the Basics
 ** task planning
 # Connectivity, architecture
-** phone connection, VR implementation, random model generation start, mobile UI
+** phone connection, VR implementation, random model generation start, mobile sketches and 2d assets start
 # Create interactions
 ** phone cont., final concept art, rand gen cont.
 # Tool functionality
