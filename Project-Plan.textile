@@ -1,13 +1,14 @@
 Weeks
 # Planning Phase
-** research, wire frame, architecture, start creating 3D models
+** research, wire frame, , start creating 3D models
 # Creating the Basics
-** island generation, physics, mobile UI, task planning
+** task planning
+# Connectivity, architecture
+** phone connection, VR implementation, random model generation start, mobile UI
 # Create interactions
-** phone connection, VR implementation, world interactions, finish 3D models
-# Connectivity
-** , final concept art
+** phone cont., final concept art, rand gen cont.
 # Tool functionality
+** world interactions, physics
 # Tasks fully implemented
 # Crafting
 # Clean up
