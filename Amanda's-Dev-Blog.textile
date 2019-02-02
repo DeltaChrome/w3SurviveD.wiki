@@ -1,3 +1,4 @@
+"Milestone 3 - Twitter post"- https://twitter.com/AmandaM88954679/status/1091516376441733120 
 *MILESTONE 3*
 *Overview*
 This week, the team honed in on making our ideas and visions for the final product of "w3 surviveD" as concreate as possible as the project proposal deadline was Thursday. We solidified our ideas in relation to the 2D phone assets (look and feel wise). Additionally, our team worked on completing the mood boards, this way we could have a strong path and clear endgame of our product. Our lead programmer got ahead of the game and decided to look up terrain generation for our forest landscape. This inspired the team to attempt to setup the Oculus Rift as we wanted to see what our basic terrain looked like in the VR environment. The highlight of this week was learning how to procedurally generate models using Maya Python.
