@@ -1,3 +1,33 @@
+*MILESTONE 3*
+*Overview*
+This week, the team honed in on making our ideas and visions for the final product of "w3 surviveD" as concreate as possible as the project proposal deadline was Thursday. We solidified our ideas in relation to the 2D phone assets (look and feel wise). Additionally, our team worked on completing the mood boards, this way we could have a strong path and clear endgame of our product. Our lead programmer got ahead of the game and decided to look up terrain generation for our forest landscape. This inspired the team to attempt to setup the Oculus Rift as we wanted to see what our basic terrain looked like in the VR environment. The highlight of this week was learning how to procedurally generate models using Maya Python.
+
+*Backlog*
+* *What was worked on and how much time*
+** This week, just like the last, was mainly focused on the interactive elements of the game. I modelled a total of 5 interactive elements. 3D assets being: a log, a leaf, a hammer, a fire bow, and a bush
+** Thanks to the in class lesson I generated approximately  30 rocks and bushes for our scene. 
+** After conduction extensive research on procedural generation, I obtained information on the randomize tool inn Maya, which allowed for the creation of random bushes for the VR environment. 
+**After learning the powers of procedural generation, the team and I were able to establish what I would be generating and what items I would be creating by hand. This helped me plan for the next sprint. 
+* *Plan for next sprint*
+** Continue to work on some VR elements that need hand modelling.
+** Learn more about procedural generation in order to continue creating elements for the environment.
+** Improve on trees previously designed in order to eliminate quads and create a uniform look across all modelled elements. By using the union, and poke tool I am able to reduce the amount of faces, therefore giving us more of the low poly look and feel that we are going for. 
+
+*Blog*
+* *Challenges*
+** Since the team and I were waiting for instructions on procedural generation, the creation of the VR environment halted. We believe it would be worth wild as we thought this could help us create the bulk of our 3D assets. This was wrong to assume as the coding process of a few trees would take just as long or if not longer than just hand modelling the assets. 
+** Maya was having a few issues this week while I was producing some of the interactive assets. This caused a delay in the production. 
+* *Successes*
+** Although waiting on the procedural instructions caused a delay, we did obtain knowledge in order to create a random set of rocks as well as bushes. 
+** I completed all 3D assets (minus trees) 
+* *Hours worked*
+** ~7hours in class work modelling.
+** ~2hours at home finishing up models and writing up milestone.
+
+Please refer to Twitter to see screenshots 
+
+
+
 "Milestone 2 - Twitter post":https://twitter.com/AmandaM88954679/status/1088928565368766464
 *MILESTONE 2*
 *Overview*
@@ -53,4 +83,3 @@ w3 SurviveD –This will be the title of the VR educational game that my team, J
 ~2h Completing my written milestone as well as organize project cards on github. 
 
 Images/Video/Links (includes the Logo, physical layout as well as colour palette
-
