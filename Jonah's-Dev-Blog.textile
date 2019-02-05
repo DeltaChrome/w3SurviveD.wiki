@@ -1,5 +1,24 @@
 Link to Blog - "Instagram":https://www.instagram.com/jonah_the_j/
 
+-MILESTONE 3
+Overview
+
+
+Backlog
+* What was worked on and how much time
+** 
+* Plan for next sprint
+** 
+
+Blog
+* Challenges
+** 
+* Successes
+** 
+* Hours worked
+** 
+
+
 -MILESTONE 2
 Overview
 This week was about doing research, getting references, and getting into the basics of our project. I worked primarily on collecting references and forming mood boards to help get an idea of the setting and style we want for the project. I also did some organizational work, re-evaluating our project plan, made some new issues on github, and helped focus objectives week to week.
