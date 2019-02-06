@@ -6,18 +6,18 @@ Overview
 
 Backlog
 * What was worked on and how much time
-** 
-* Plan for next sprint
-** 
+** This week was about learning and testing procedural generation and network connectivity. For me personally it was difficult to try and plan out our development schedule not knowing how long these features would take to implement. I spent all my time during class re-allocating work and re-evaluating our schedule. Most of my out of class time was spent providing a team member with in depth details of the project flow.
+
 
 Blog
 * Challenges
-** 
+** Not knowing how long a feature will take to implement due to us not knowing anything about the feature, and try to plan and account for that was my biggest challenge this week.
 * Successes
-** 
+** We have a much more even spread of the work now that we have a better idea of what needs to be done and what can be done by procedural generation.
 * Hours worked
-** 
-
+** All of both classes plus 2 additional hours.
+* Plan for next sprint
+** Hopefully we can get the connectivity between the VR headset working so I can fully focus on getting the 2D assets done for the phone interactions. If connectivity and procedural generation are delayed another week before we can properly test I will need to assist with programming.
 
 -MILESTONE 2
 Overview
