@@ -8,8 +8,9 @@ Weeks
 # Create interactions
 ** phone cont., VR implementation cont., final concept art, rand gen cont, 2d assets cont.
 # Tool functionality
-** world interactions, physics
+** world interactions, physics, project presentation
 # Tasks fully implemented
+** world interactionszzzz
 # Crafting
 # Clean up
 # Testing
