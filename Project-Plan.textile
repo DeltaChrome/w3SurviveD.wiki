@@ -6,7 +6,7 @@ Weeks
 # Connectivity, architecture
 ** phone connection, VR implementation, random model generation start, mobile sketches and 2d assets start
 # Create interactions
-** phone cont., VR implementation cont., final concept art, rand gen cont, 2d assets cont.
+** phone cont., VR implementation cont., final concept art, rand gen cont, 2d assets cont, audio start.
 # Tool functionality
 ** world interactions, physics, project presentation
 # Tasks fully implemented
