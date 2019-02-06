@@ -52,4 +52,7 @@ Created a few wireframes to double as concept art on how the VR experience shoul
 SPRINT 2:
 https://jacobtynski.blogspot.com/2019/01/w3-survived-sprint-2.html
 
+SPRINT 3:
+Blogs will be posted directly in here after this week until I find another area to post. The current method "Blogger" is being removed for good.
+
 
