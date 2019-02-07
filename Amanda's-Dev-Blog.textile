@@ -15,6 +15,8 @@ This week, the teamed works towards answering one common question: "What do you 
 ** Creating an individual image for all 22 of these assets in order to use later on for the alpha presentation.
 ** Made a list of all sound elements we would like to create and incorporate withing the game
 ** Created a project card with a decomposed look at what the background music would sound like (divided into 3 layers) 
+** Researching different way to make specific sounds. 
+** Researching background music in video games
 * *Plan for next sprint*
 ** Adjust any 3D assets if need be. 
 ** Conduct research on how we will create certain sound effects
