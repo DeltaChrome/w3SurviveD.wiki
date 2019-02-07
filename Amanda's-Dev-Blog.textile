@@ -1,3 +1,41 @@
+"Milestone 4 - Twitter post"- 
+*MILESTONE 4*
+*Overview*
+This week, the teamed works towards answering one common question: "What do you feel is the most important thing to show "our client" during the alpha presentation?". This helped all of us define a certain task for ourselvs to be completed before the 15th. One of these taks would be having a working VR environment to show, another was having the phone networking UI working, another being a video showcasing the interactivity of the phone with the world, and the last, being my task, collages of all design 3D Assets.  
+
+*Backlog*
+* *What was worked on and how much time*
+** Reworking 3D assets in order to optimize them for the VR environment in hopes of not overloading the browser
+** Deleting all unseen inside faces of the 3D assets 
+** Further Dividing and poking these assets to then reduce the number of faces, hence, giving it it low poly look and feel 
+** Finishing up with proceedural asset generation  
+** Adding a lambert and colour to all 22 3D assets 
+** Creating an individual image for all 22 of these assets in order to use later on for the alpha presentation.
+** Made a list of all sound elements we would like to create and incorporate withing the game
+** Created a project card with a decomposed look at what the background music would sound like (divided into 3 layers) 
+* *Plan for next sprint*
+** Adjust any 3D assets if need be. 
+** Conduct research on how we will create certain sound effects
+** Conduct research on similar background music already used in other games 
+
+*Blog*
+* *Challenges*
+** This week consisted of alot of repetition: deleting faces, poke, divide, reduce, colour, save image, repeat... X22. this made the process slightly more painful, but nonetheless rewarding as we were able to see the final look of most of the assets  
+** While saving items, I realized I made a union between the tree trunck and leaves, which would cause a problem during the colouring phase as they had to be two seperate lamberts. I was obliged to go back and start the process over. 
+* *Successes*
+** completed all 3D assets by colouring them. 
+** exporting all assets out to be ready for the VR environment and the Alpha presentation
+** getting genuinly excited to start the sound production process 
+
+* *Hours worked*
+** ~4hours in class work modelling + colouring.
+** ~3hours in class sound production research
+** ~2hours at home  writing up milestone.
+
+Please refer to Twitter to see screenshots 
+
+
+
 "Milestone 3 - Twitter post"- https://twitter.com/AmandaM88954679/status/1091516376441733120 
 *MILESTONE 3*
 *Overview*
