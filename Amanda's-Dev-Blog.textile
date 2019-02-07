@@ -3,7 +3,7 @@
 "Milestone 4 - Twitter post"- 
 *MILESTONE 4*
 *Overview*
-This week, the teamed works towards answering one common question: "What do you feel is the most important thing to show "our client" during the alpha presentation?". This helped all of us define a certain task for ourselves to be completed before the 15th. One of these taks would be having a working VR environment to show, another was having the phone networking UI working, another being a video showcasing the interactivity of the phone with the world, and the last, being my task, collages of all design 3D Assets.  
+This week, the teamed works towards answering one common question: "What do you feel is the most important thing to show "our client" during the alpha presentation?". This helped all of us define a certain task for ourselves to be completed before the 15th. One of these tasks would be having a working VR environment to show, another was having the phone networking UI working, another being a video showcasing the interactivity of the phone with the world, and the last, being my task, collages of all design 3D Assets.  
 
 *Backlog*
 * *What was worked on and how much time*
