@@ -1,8 +1,27 @@
 Link to Blog - "Instagram":https://www.instagram.com/jonah_the_j/
+-MILESTONE 4
+
+Overview
+* 2D phone asset creation and preparation for project presentation
+
+Backlog
+* What was worked on and how much time
+** Worked on 2D assets for the duration of both classes.
+
+Blog
+* Challenges
+** It just took time to make sure they were done right, with a consistent style.
+* Successes
+** They look great, working closely with Amanda made sure our styles were similar and so they all look great.
+* Hours worked
+** All the hours during class time.
+* Plan for next sprint
+** finish 2D assets, discuss with teammates what our goals are over the reading week
+
 
 -MILESTONE 3
 Overview
-
+*lots of learning this week.
 
 Backlog
 * What was worked on and how much time
