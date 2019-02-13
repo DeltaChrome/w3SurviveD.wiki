@@ -105,7 +105,7 @@ Blog
 One of the big challenges this week for me was figuring out the networking. I myself struggle with anything around networking. So I have hit a few speed bumps. I hope to get some communication between our application and some other external page.
 
 In terms of successes, I have been able to make some nice looking collages for the 3d models that Amanda made in Maya.
-(See below).
+
 
 
 8+ Hours Worked
