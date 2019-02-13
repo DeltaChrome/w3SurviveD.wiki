@@ -56,3 +56,6 @@ SPRINT 3:
 Blogs will be posted directly in here after this week until I find another area to post. The current method "Blogger" is being removed for good.
 https://jacobtynski.blogspot.com/2019/02/w3-survived-sprint-3.html
 
+SPRINT 4:
+Okay, this is actually the last one
+https://www.blogger.com/blogger.g?blogID=8988251250515370477#allposts/postNum=0
