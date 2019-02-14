@@ -1,3 +1,29 @@
+EDITING MILESTONE5
+"Milestone 5 - Twitter post":https://twitter.com/AmandaM88954679/status/1093617925137678336
+*MILESTONE 5*
+*Overview*
+based off the question to be answered last week (What do you feel is the most important thing to show "our client" during the alpha presentation?) this week, the teamed works towards creating a "working" product to demonstrate these answers. I personally wanted all assets to be shown so a collage was made aswell as a video demonstrating the phone interactivaty. Jacob worked on the code to make terrain generation a stable of the presentation. Additionally we talked about our progress with phone networking and how we will make it interact with the VR user. 
+
+*Backlog*
+* *What was worked on and how much time*
+** I worked on rallying up the team to stya on track with the task that would be presented during the alpha presentation
+** Searched up multiple way on how to produce the sound effects that we require
+** Conduct research on similar background music already used in other games 
+
+*Blog*
+* *Challenges*
+** This weeks weather impeeded on the team meeting up in class for our regular 4 hours. this forced us to communicate remotly from home which isint always the best. 
+** Doing research often makes you want to do so much in order to achieve the best product regardless of time, however, I hate to take a step back and make sure that time would allow for all the sounds that we would like to include  
+* *Successes*
+** completed the Alpha presentation
+** got that much closer to a final product due to the fact that all assets are officially completed 
+
+* *Hours worked*
+** ~4hours in class sound production research
+** ~2hours at home  writing up milestone and doing sound research.
+
+Please refer to Twitter to see screenshots 
+
 "Milestone 4 - Twitter post":https://twitter.com/AmandaM88954679/status/1093617925137678336
 *MILESTONE 4*
 *Overview*
