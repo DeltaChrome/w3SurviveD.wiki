@@ -1,4 +1,4 @@
-"Milestone 5 - Twitter post":https://twitter.com/AmandaM88954679/status/1093617925137678336
+"Milestone 5 - Twitter post":https://twitter.com/AmandaM88954679/status/1097155944973135872
 *MILESTONE 5*
 *Overview*
 based off the question to be answered last week (What do you feel is the most important thing to show "our client" during the alpha presentation?) this week, the teamed works towards creating a "working" product to demonstrate these answers. I personally wanted all assets to be shown so a collage was made as well as a video demonstrating the phone interactivity. Jacob worked on the code to make terrain generation a staple of the presentation. Additionally we talked about our progress with phone networking and how we will make it interact with the VR user. 
