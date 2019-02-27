@@ -59,3 +59,14 @@ https://jacobtynski.blogspot.com/2019/02/w3-survived-sprint-3.html
 SPRINT 4:
 Okay, this is actually the last one
 https://www.blogger.com/blogger.g?blogID=8988251250515370477#allposts/postNum=0
+
+SPRINT 5:
+Over the past week or so I have been extremely busy with school work that was pushed back to just after reading week. My computer was rendering my movie assignment from tuesday night until sunday morning. Any time that it was not rendering I was animating, researching sounds/music or sleeping. This sprints update is very small. Nevertheless, some work has been done just no results to show for it. 
+
+* worked on player movement
+* researched oculus controls
+* refined type of player movement
+
+After some more research and testing with other games movement. I discovered that our original plan to have the joystick move the player throughout the world was going to be a bad idea. The scale of motion sickness and always feeling unstable did not make for a good experience unless the player was sitting down. Games where the player was flying realistically or sitting in a car or plane, normal player movements felt fine. However, when it came to walking using the joystick the disconnect between what the brain was seeing and what the body was doing wasn't ideal. Probably worse than when you just get off the treadmill. So to be more friendly to new users of VR and people that do get motion sickness as it is, we have decided to switch to teleportation controls. Changing the controls does not really set us back at this point in time as the player code is not finished, it will also not need to be changed too much to switch control types.
+
+Around 4 hours was spent on this sprint
