@@ -110,3 +110,28 @@ In terms of successes, I have been able to make some nice looking collages for t
 
 8+ Hours Worked
 
+**MILESTONE 5**
+
+Backlog
+
+* Spent 2+ Finding libraries for draggable elements (Mobile Specific).
+* Spent 3+ on researching on W3Schools.
+* Spent 2+ Hours on finding ways to remove the address bar/action tab on mobile devices(Enables a Fullscreen Experience)
+* Spent 4+ on Mobile aspect of the (The Crafting Mechanic and Additional Cards)
+
+Next Sprint
+
+* Connect the Mobile and VR by having the mobile user be able to craft a tool and give it to the VR user
+* Work more with Socket IO (Find the best way to communicate between the two users through networking)
+* Finish the Cards for all the craftable tools
+* Work on developing an inventory system for the material collected
+
+Blog
+
+Since the users, the main mobile interaction is clicking and dragging. I wanted this interaction to be as smooth and undisruptive as possible. The challenge I faced was doing that. The standard way of making HTML elements draggable was laggy and unresponsive. This problem led me towards searching for a library that handles smooth and responsive dragging of elements. I was successfully able to find a library for that. the library is Plain-Draggable (https://anseki.github.io/plain-draggable/).
+
+For the other challenge was that the actual interaction on the mobile was a bit disruptive with the address bar constantly popping up when dragging elements across the screen. I looked at many browsers that offer a fullscreen mode (Chrome Firefox, Edge) None seem to be able to get it working. So I dived in a researched this a bit. And I found a mobile application you can get on the play store that removes the address bar and the action tab while on a site(ie our application) So within this application, you can now drag elements without disturbance. Which is big for immersion.
+
+
+11+ Hours Worked
+
