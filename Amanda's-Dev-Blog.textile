@@ -1,3 +1,30 @@
+"Milestone 6 - Twitter post":https://twitter.com/AmandaM88954679/status/1097155944973135872
+*MILESTONE 6*
+*Overview*
+This week, we sat down and similarly to the alpha presentation, we questioned each other on what we would individually like to see working for the beta prototype presentation. The General consensus that we came to was that we all wanted to see a game in which had proper terrain generation with the main 3D elements created in the world. Additionally, we have aimed to have 2/3 main survival tasks to work (axe cutting tree, making fire with fire bow). We will also be working on having the phone interactions for the "tool creation" process working and hopefully have them working in conjunction with VR game. this is where my work this week comes in. 
+
+*Backlog*
+* *What was worked on and how much time*
+** I started this week by doing a few administrative and organizational things with my teammates. this is where we established our team and individual goals for the beta presentation. 
+** I then moved on to finishing up the 3D model of the hands that will be placed in VR to replace the remotes. 
+** Conducted research on the socketIO in order to prepare for the networking portion of the game once Matt finishes with the interactions
+** Conducted research on haptic feedback for the VR users through remote vibrations and sound this way we may implement it once Jacob finishes the game basics of the code. 
+
+*Blog*
+* *Challenges*
+** This week was particularly challenging in the way that I felt slightly useless to my teammates. I have completed all predicted work a week in advance which in terms motivates me to attempt to help where I can such as do research ahead of time, however all these elements and their implementation depend on other parts of the project being completed, hence causing a halt. 
+** As mentioned last week, doing research often makes you want to do so much in order to achieve the best product regardless of time, however, I hate to take a step back and make sure that time would allow for the features that we currently would like to incorporate
+* *Successes*
+** Developing a clear path to success for the Beta Presentation
+** Completed the in VR hands 
+
+* *Hours worked*
+** ~6hours in class research and hand modelling
+** ~2hours at home  writing up milestone and doing sound research.
+
+Please refer to Twitter to see screenshots 
+
+
 "Milestone 5 - Twitter post":https://twitter.com/AmandaM88954679/status/1097155944973135872
 *MILESTONE 5*
 *Overview*
