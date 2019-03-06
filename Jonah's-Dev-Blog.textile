@@ -1,5 +1,24 @@
 Link to Blog - "Instagram":https://www.instagram.com/jonah_the_j/
 
+-MILESTONE 6
+
+Overview
+* We have had to re-evaluate and re-focus on our primary goals and the MVP for both the beta presentation and our final submission. The plan is to focus on getting the interactions finished as soon as possible so we can get to adding the actual game parts.
+
+Backlog
+* What was worked on and how much time
+** All my time was spent re-organizing the team and re-focusing team members onto the pressing issues.
+
+Blog
+* Challenges
+** The number of assignments in our other classes is clearly affecting the teams focus on this project.
+* Successes
+** We should now be on a good path to finishing the project.
+* Hours worked
+** Class time.
+* Plan for next sprint
+** Keep everyone focused on a clear weekly goal. And getting the phone interactions working.
+
 -MILESTONE 5
 
 Overview
