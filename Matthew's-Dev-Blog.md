@@ -135,3 +135,24 @@ For the other challenge was that the actual interaction on the mobile was a bit 
 
 11+ Hours Worked
 
+**MILESTONE 6**
+
+Backlog
+
+* Spent 30+ Working on the Mobile Portion
+* Spent 4+ Researching possible alternative methods
+
+Next Sprint
+
+* Finish the Mobile Portion Before the Beta presentation.
+* Work on Beta Presentation.
+* Get the networking between mobile and VR working.
+
+Blog
+
+I had many challenges this week while working on the mobile portion. Specifically with javascript. I have been having a lot of battles against it and its mobile compatibilities. one way worked, which ultimately cause something else to not work. This was a repeating pattern all last week. It is extremely frustrating. 
+
+In terms of success, I have yet to achieve my goal. However, I have found a few more resources that may leave on the path to success. So I hope all goes well in time for the beta presentation.
+
+30+ Hours Worked
+
