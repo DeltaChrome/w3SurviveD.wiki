@@ -1,4 +1,4 @@
-"Milestone 7 - Twitter post":https://twitter.com/AmandaM88954679/status/1097155944973135872
+"Milestone 7 - Twitter post":https://twitter.com/AmandaM88954679/status/1104015780197195777
 *MILESTONE 7*
 *Overview*
 This week, we had a little team regroup session. Due to multiple other assignments in other classes, we have been particularly distracted completing those tasks. We decided to establish the minimum viable features for the beta presentation. This encouraged us to complete tasks in increments. For example: if we would have to implement connectivity, we wouldn't work on it all in one sitting, but instead would work on a few features of the connectivity such as gaining communication from one device to another. 
