@@ -1,6 +1,35 @@
 "Milestone 6 - Twitter post":https://twitter.com/AmandaM88954679/status/1097155944973135872
 *MILESTONE 6*
 *Overview*
+This week, we had a little team regroup session. Due to multiple other assignments in other classes, we have been particularly distracted completing those tasks. We decided to establish the minimum viable features for the beta presentation. This encouraged us to complete tasks in increments. For example: if we would have to implement connectivity, we wouldn't work on it all in one sitting, but instead would work on a few features of the connectivity such as gaining communication from one device to another. 
+
+*Backlog*
+* *What was worked on and how much time*
+** I started this week by continuing a few administrative and organizational items with my teammates.  
+** Conducted more research on the socketIO in order to prepare for the connectivity 
+** Started two device connectivity with Jonah. we managed to get both the controller (which will be the phone) and the VR world talking. 
+** Conducted research on haptic feedback for the VR users through remote vibrations
+** Conducted research on certain methods to accomplish a few tasks - This was to help lighten the load off Jacobs shoulders 
+
+*Blog*
+* *Challenges*
+** This week was slightly challenging as we are waiting on a few features to be completed in order to implement other features. this causes a slight hault in progress.
+** Other classes have definitely been a major factor for the team and class. Often times accomplishing other tasks is difficult due to the workload. nonetheless, I believe the team accomplished many of tasks that could be great to show during the Beta presentation  
+* *Successes*
+** Developing a clear path to success for the Beta Presentation
+** Getting a big portion of the connectivity completed
+** Refocusing
+
+* *Hours worked*
+** ~8 hours in class research and connectivity
+** ~2 hours at home  writing up milestone and doing sound research.
+
+Please refer to Twitter to see screenshots 
+
+
+"Milestone 6 - Twitter post":https://twitter.com/AmandaM88954679/status/1097155944973135872
+*MILESTONE 6*
+*Overview*
 This week, we sat down and similarly to the alpha presentation, we questioned each other on what we would individually like to see working for the beta prototype presentation. The General consensus that we came to was that we all wanted to see a game in which had proper terrain generation with the main 3D elements created in the world. Additionally, we have aimed to have 2/3 main survival tasks to work (axe cutting tree, making fire with fire bow). We will also be working on having the phone interactions for the "tool creation" process working and hopefully have them working in conjunction with VR game. this is where my work this week comes in. 
 
 *Backlog*
