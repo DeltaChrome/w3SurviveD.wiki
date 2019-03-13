@@ -135,6 +135,25 @@ For the other challenge was that the actual interaction on the mobile was a bit 
 
 11+ Hours Worked
 
+**MILESTONE 7**
+
+Backlog
+
+* Spent 10+ Finishing the Mobile Interaction
+
+Next Sprint
+
+* Work on Beta Presentation.
+* Get the networking between mobile and VR working.
+
+Blog
+
+After having a number of challenges, mobile interaction has been altered. The idea of dragging objects has been replaced with buttons. After all the mechanics of the mobile interaction was done, I moved on to the actual aesthetics, which were mainly done through CSS. I did have a lot of trouble at first with CSS but was able to tackle it. Now, that the mobile is done I have to work on getting the communication working with the VR side which is still a challenge.
+
+In terms of success, the mobile side is mostly complete.
+
+10+ Hours Worked
+
 **MILESTONE 6**
 
 Backlog
@@ -155,4 +174,3 @@ I had many challenges this week while working on the mobile portion. Specificall
 In terms of success, I have yet to achieve my goal. However, I have found a few more resources that may leave on the path to success. So I hope all goes well in time for the beta presentation.
 
 30+ Hours Worked
-
