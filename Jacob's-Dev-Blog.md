@@ -75,3 +75,6 @@ SPRINT 6:
 This week was one of those weeks where a lot of effort was put in and nothing to show for it. I had tested and tried out several control types and didn't get any of them working. I am missing some bit of information or have some kind of misunderstanding with how the libraries work and will be resolving the issues with the TA and prof. during the next scrum meeting. Most of the code that I found was supposed to work with a copy paste, and they did not. Once the controller issue is fixed, I will be able to add the user interaction. During my down time from the controller issues I re-visited the terrain generation code and adjusted a few areas to allow for smoother terrain. I also identified several problems with the terrain code and have a plan to fix them for the final product.
 
 About 6 hours was spent on this sprint.
+
+SPRINT 7:
+https://jacobtynski.blogspot.com/2019/03/w3-survived-sprint-7.html
