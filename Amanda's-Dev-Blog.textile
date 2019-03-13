@@ -1,4 +1,4 @@
-"Milestone 8 - Twitter post":
+"Milestone 8 - Twitter post":https://twitter.com/AmandaM88954679/status/1105872067621093377
 *MILESTONE 8*
 *Overview*
 This week, the team ran into a few task completion issues. this halted a majority of other tasks due to the fact that these task relied on this one being completed. nonetheless, we worked around this task not being completed. We decided to go ahead and code the connectivity portion despite not having the phone interactions. We managed to create a small application that would  communicate from from a desktop or mobile phone to the VR world user. We managed to be able to send in all necessary tools such as the Axe, Hammer, and firebow based off of basic buttons. We also made great progress in the discovery of sound implementation, and HTML page linking due to the other assignments that we have been working on. We must now  implement these features
