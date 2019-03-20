@@ -78,3 +78,6 @@ About 6 hours was spent on this sprint.
 
 SPRINT 7:
 https://jacobtynski.blogspot.com/2019/03/w3-survived-sprint-7.html
+
+SPRINT 8:
+https://jacobtynski.blogspot.com/2019/03/w3-survived-sprint-8.html
