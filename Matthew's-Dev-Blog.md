@@ -174,3 +174,30 @@ I had many challenges this week while working on the mobile portion. Specificall
 In terms of success, I have yet to achieve my goal. However, I have found a few more resources that may leave on the path to success. So I hope all goes well in time for the beta presentation.
 
 30+ Hours Worked
+
+**MILESTONE 8**
+
+Backlog
+
+* Spent 5+ Adding the Hammer, Axe and FireBow Crafting Interaction
+* Spent 2+ Refining the Mobile Interaction
+* Spent 2+ Setting up Mobile Interaction for Beta Presentation
+* Spent 1+ Working on Beta Presentation Slides
+
+Next Sprint
+
+* Continue Refining the Mobile Interaction
+* Work on Animation for the Mobile Interaction (Not a Priority)
+* Work on Responsiveness of Mobile Interaction (Get it working properly on most devices)
+* Help with the Connectivity between the Mobile and VR Interactions
+
+Blog
+
+I didn't have many challenges this week. But I was able to get a bit of user testing done for the mobile interaction. It seems to me like the main problem with the application is the responsiveness on many devices doesn't work the way it should. I plan to look further into the problem and find solutions. I currently the application on a third-party application I got off the google play store, which takes away the action and address bar, however, this solution is not viable.
+
+In terms of success, I all tools are complete on mobile interaction. Leaving it up to just refining and fixing bug issues from the user testing. This is a great time as we are coming close to the final presentation and submission.
+
+Here are some media for the blog. It is a link to a video of the mobile interaction playing on my Galaxy S9.
+Link: https://drive.google.com/open?id=1hLAcepDhpFJNehSGcBLmsvy_YJ6DMcLh
+
+10+ Hours Worked
