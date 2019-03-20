@@ -1,5 +1,43 @@
 Link to Blog - "Instagram":https://www.instagram.com/jonah_the_j/
 
+-MILESTONE 8
+
+Overview
+* Beta Presentation went well, focusing in on the mvp.
+
+Backlog
+* What was worked on and how much time
+** Connectivity between a controller client and the vr. Got Things to spawn.
+
+Blog
+* Challenges
+** The number of assignments in our other classes is clearly affecting the teams focus on this project.
+* Successes
+** Should be focused back in on the mvp
+* Hours worked
+** Class time.
+* Plan for next sprint
+** MVP! and clean up for final project.
+
+-MILESTONE 7
+
+Overview
+* Team issues
+
+Backlog
+* What was worked on and how much time
+** lots of issues.
+
+Blog
+* Challenges
+** Team issues
+* Successes
+** We worked it out.
+* Hours worked
+** Class time.
+* Plan for next sprint
+** Teamwork.
+
 -MILESTONE 6
 
 Overview
