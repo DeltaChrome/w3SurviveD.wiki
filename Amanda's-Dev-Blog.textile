@@ -1,4 +1,4 @@
-"Milestone 9 - Twitter post":https://twitter.com/AmandaM88954679/status/1105872067621093377
+"Milestone 9 - Twitter post":https://twitter.com/AmandaM88954679/status/1109072878752788480
 *MILESTONE 9*
 *Overview*
 This week, the team ran into a few task completion issues regarding the visual aesthetic and design of the assets and of the game in general. we had a few team members disagree with the direction in which the style should go in. This caused me to essentially have to restyle the UV maps a total of 4 times. based off of the beta presentation feedback, we had originally thought that making the environment look as unrealistic would work to our advantage due to the fact that it already looked unrealistic since the gen terrain and assets have been low poly, however, we conducted user testing in order to get feedback and received word that this style doesn't really match the "survival" theme of the game. Back to the drawing board!  
