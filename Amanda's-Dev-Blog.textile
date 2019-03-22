@@ -1,3 +1,32 @@
+"Milestone 9 - Twitter post":https://twitter.com/AmandaM88954679/status/1105872067621093377
+*MILESTONE 9*
+*Overview*
+This week, the team ran into a few task completion issues regarding the visual aesthetic and design of the assets and of the game in general. we had a few team members disagree with the direction in which the style should go in. This caused me to essentially have to restyle the UV maps a total of 4 times. based off of the beta presentation feedback, we had originally thought that making the environment look as unrealistic would work to our advantage due to the fact that it already looked unrealistic since the gen terrain and assets have been low poly, however, we conducted user testing in order to get feedback and received word that this style doesn't really match the "survival" theme of the game. Back to the drawing board!  
+
+*Backlog*
+* *What was worked on and how much time*
+** Re making the sky map
+** Re UV mapping tools 
+** Re sizing tools 
+** Re texturing assets
+** Re modelling assets 
+*Blog*
+* *Challenges*
+** This week was slightly challenging as we have been waiting for a task to be completed as we cant implement a major portion of the project without
+** Other classes have definitely been a major factor for the team and class. Often times accomplishing other tasks is difficult due to the workload.
+* *Successes*
+** Discovering multiple different portions of code that we will need for this project while doing other assignments for this class
+** Getting a greater portion of the connectivity completed
+** Sound editing
+
+* *Hours worked*
+** ~8 hours in class 
+** ~2 hours at home  modelling
+
+Please refer to Twitter to see screenshots 
+
+
+
 "Milestone 8 - Twitter post":https://twitter.com/AmandaM88954679/status/1105872067621093377
 *MILESTONE 8*
 *Overview*
