@@ -10,14 +10,14 @@ This week, the team ran into a few task completion issues regarding the visual a
 ** Re sizing tools 
 ** Re texturing assets
 ** Re modelling assets 
+** User testing (apprx 10 people sample) 
+
 *Blog*
 * *Challenges*
-** This week was slightly challenging as we have been waiting for a task to be completed as we cant implement a major portion of the project without
-** Other classes have definitely been a major factor for the team and class. Often times accomplishing other tasks is difficult due to the workload.
+** This week was slightly challenging as we have been disagreeing on style 
+** Team dynamic changes
 * *Successes*
-** Discovering multiple different portions of code that we will need for this project while doing other assignments for this class
-** Getting a greater portion of the connectivity completed
-** Sound editing
+** Receiving the chance to complete User testing in  order to get feedbac
 
 * *Hours worked*
 ** ~8 hours in class 
