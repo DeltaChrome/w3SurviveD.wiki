@@ -81,3 +81,14 @@ https://jacobtynski.blogspot.com/2019/03/w3-survived-sprint-7.html
 
 SPRINT 8:
 https://jacobtynski.blogspot.com/2019/03/w3-survived-sprint-8.html
+
+SPRINT 9:
+This sprint everything finally came together. With the help of another group and the continuous help of the professor and TA, the axe mechanic works exactly as intended. Along with it, a chopping sound was added as well as haptic feedback for the controllers for when the axe collides with the tree.
+
+I also did a quick test with a family member to see what they could do with minimal information. It was clear from the test that more visual feedback is needed including current tasks and dropping items for the user to pick up after a tree is chopped down.
+
+Lastly I started to chip away at the code for the players inventory so that the bag information can be sent to the mobile users/server.
+
+Now that I have a framework that is running properly I expect to have the rest of the tools done within the next sprint, or at least very close.
+
+About 12 hours was spent on this sprint.
