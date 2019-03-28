@@ -201,3 +201,27 @@ Here are some media for the blog. It is a link to a video of the mobile interact
 Link: https://drive.google.com/open?id=1hLAcepDhpFJNehSGcBLmsvy_YJ6DMcLh
 
 10+ Hours Worked
+
+**MILESTONE 9**
+
+Backlog
+
+* Spent 3+ Hours BugFixing
+* Spent 5+ Hours Making the Mobile Interaction Responsive on all platforms (Mobile)
+* Spent 1+ Hours Working on Final Presentation
+* Spent 1+ Hour User Testing
+* Spent 1+ Merging the Mobile and VR to work together in one repository.
+
+Next Sprint
+
+* Continue Refining the Mobile Interaction
+* Continue Bug Fixing for the Mobile Interaction
+* Work on Final Presentation
+
+Blog
+
+No real challenges this week mainly bug fixing. One main challenge was fixing the responsiveness. I searched for libraries to do it automatically. But they were confusing and hard to incorporate. So I did all the responsiveness through code manually. I ran into a problem here and there with alignment and spacing. But eventually, I got it fully responsive. I still hope to continue user testing to find more bug to fix. In terms of success, mobile interaction is complete. And reaches our medium viable prototype.
+
+Here are some media for the blog. It is a link to a video of the mobile interaction playing on my Galaxy S9.
+
+11+ Hours Worked
