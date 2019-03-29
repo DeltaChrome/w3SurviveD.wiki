@@ -1,4 +1,4 @@
-"Milestone 10 - Twitter post":
+"Milestone 10 - Twitter post":https://twitter.com/AmandaM88954679/status/1111696747984642048
 *MILESTONE 10*
 *Overview*
 This week, the team worked towards the minimum viable prototype. Our original scope had planned for three survival activities, however, we are currently planning on refining and perfecting 2 activities: tree cutting with an axe, and fire making with a fire bow. We are currently at a positive state. We are receiving all desired feedback including: controller haptic feedback, sounds effects, and visual cues. We will be working on refining these two primary activities as well as scene optimization as we have an overload of faces. 
