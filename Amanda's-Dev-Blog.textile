@@ -1,3 +1,33 @@
+"Milestone 10 - Twitter post":
+*MILESTONE 10*
+*Overview*
+This week, the team worked towards the minimum viable prototype. Our original scope had planned for three survival activities, however, we are currently planning on refining and perfecting 2 activities: tree cutting with an axe, and fire making with a fire bow. We are currently at a positive state. We are receiving all desired feedback including: controller haptic feedback, sounds effects, and visual cues. We will be working on refining these two primary activities as well as scene optimization as we have an overload of faces. 
+*Backlog*
+* *What was worked on and how much time*
+** Refining and optimizing scene
+** VR testing 
+** Audio editing
+** Organized task left in order to complete MVP 
+** Preparing code for fire particle result (following the making of a fire) 
+** User testing (apprx 3 people)
+
+
+*Blog*
+* *Challenges*
+** Figuring out timing of audio (understanding that the sound must play from pt 0 otherwise there will be a delay after the action has been completed)
+
+* *Successes*
+** Finally coming to a consensus on a style for the environment. 
+** Having a fully functioning axe task
+** Started fire bow task
+
+* *Hours worked*
+** ~8 hours in class 
+** ~2 hours at home organizing
+
+Please refer to Twitter to see screenshots 
+
+
 "Milestone 9 - Twitter post":https://twitter.com/AmandaM88954679/status/1109072878752788480
 *MILESTONE 9*
 *Overview*
