@@ -1,5 +1,24 @@
 Link to Blog - "Instagram":https://www.instagram.com/jonah_the_j/
 
+-MILESTONE 9
+
+Overview
+* getting ready for last sprint.
+
+Backlog
+* What was worked on and how much time
+** mainly testing and organization.
+
+Blog
+* Challenges
+** focusing on one objective at  a time. There is still a lot we can do but what we do next kept changing.
+* Successes
+** Axe is in working order, and we have reached a basic mvp.
+* Hours worked
+** Class time.
+* Plan for next sprint
+** Try to keep the focus of the team on one objective at a time.
+
 -MILESTONE 8
 
 Overview
